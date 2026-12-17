@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Srividya 👋
 
-<!--
-**Srividya023/Srividya023** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I hold a Master's degree in Data Science and have experience working across Data Engineering, Artificial Intelligence, Machine Learning and Web Development.
 
-Here are some ideas to get you started:
+Throughout my professional and academic journey, I've had the opportunity to work on different technologies, explore diverse domains and develop solutions to real-world problems. I enjoy understanding how things work, experimenting with new technologies and turning ideas into functional applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+This GitHub is a collection of my personal projects, technical experiments and things I've built along the way.
+
+I believe there is always something new to learn, a different approach to explore and room to improve.
+
+---
+
+*Curiosity keeps me learning, and learning keeps me building.*
